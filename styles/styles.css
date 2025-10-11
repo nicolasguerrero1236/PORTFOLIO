@@ -47,10 +47,6 @@ h1.titulo-animado {
 
 
 
-
-
-
-
 /* boton ver mis proyectos */
 .button {
   --black-700: hsla(0 0% 12% / 1);
@@ -320,6 +316,14 @@ nav .navbar-nav li a:hover {
 
 
 
+
+
+
+
+
+
+
+
 /* redes */
 .card {
   width: fit-content;
@@ -443,7 +447,6 @@ footer .card {
 
 /* Quitar cualquier posicionamiento absoluto del footer */
 footer.footer_proyectos {
-  position: static; /* o simplemente borrar la línea position */
   width: 100%;
 }
 
@@ -572,3 +575,4 @@ footer.footer_proyectos {
   from { transform: translateY(0.1em); }
   to { transform: translateY(-0.1em); }
 }
+
