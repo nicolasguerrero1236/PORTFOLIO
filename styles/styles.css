@@ -16,9 +16,17 @@ body {
 }
 
 @keyframes gradientShift {
-  0% { background-position: 0% 50%; }
-  50% { background-position: 100% 50%; }
-  100% { background-position: 0% 50%; }
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
 }
 
 
@@ -28,19 +36,30 @@ h1.titulo-animado {
   font-weight: bold;
   overflow: hidden;
   white-space: nowrap;
-  border-right: 4px solid #0d6efd; /* cursor */
+  border-right: 4px solid #0d6efd;
+  /* cursor */
   width: 0;
-  animation: escribir 3s steps(30) forwards, parpadeo 0.7s infinite ;
+  animation: escribir 3s steps(30) forwards, parpadeo 0.7s infinite;
 }
 
 @keyframes escribir {
-  from { width: 0; }
-  to { width: 100%; }
+  from {
+    width: 0;
+  }
+
+  to {
+    width: 100%;
+  }
 }
 
 @keyframes parpadeo {
-  50% { border-color: transparent; }
-  100% { border-color: #0d6efd; }
+  50% {
+    border-color: transparent;
+  }
+
+  100% {
+    border-color: #0d6efd;
+  }
 }
 
 
@@ -58,7 +77,7 @@ h1.titulo-animado {
   position: relative;
 
   display: flex;
-  align-items:center;
+  align-items: center;
   gap: 0.5rem;
 
   transform-origin: center;
@@ -103,11 +122,9 @@ h1.titulo-animado {
   width: 100%;
   height: 100%;
   background-color: hsla(260 97% 61% / 0.75);
-  background-image: radial-gradient(
-      at 51% 89%,
+  background-image: radial-gradient(at 51% 89%,
       hsla(266, 45%, 74%, 1) 0px,
-      transparent 50%
-    ),
+      transparent 50%),
     radial-gradient(at 100% 100%, hsla(266, 36%, 60%, 1) 0px, transparent 50%),
     radial-gradient(at 22% 91%, hsla(266, 36%, 60%, 1) 0px, transparent 50%);
   background-position: top;
@@ -121,6 +138,7 @@ h1.titulo-animado {
 .button:is(:hover, :focus-visible) {
   --active: 1;
 }
+
 .button:active {
   transform: scale(1);
 }
@@ -189,26 +207,32 @@ h1.titulo-animado {
 .button .sparkle .path:nth-child(1) {
   --scale_path_1: 1.2;
 }
+
 .button .sparkle .path:nth-child(2) {
   --scale_path_2: 1.2;
 }
+
 .button .sparkle .path:nth-child(3) {
   --scale_path_3: 1.2;
 }
 
 @keyframes path {
+
   0%,
   34%,
   71%,
   100% {
     transform: scale(1);
   }
+
   17% {
     transform: scale(var(--scale_path_1, 1));
   }
+
   49% {
     transform: scale(var(--scale_path_2, 1));
   }
+
   83% {
     transform: scale(var(--scale_path_3, 1));
   }
@@ -218,11 +242,9 @@ h1.titulo-animado {
   position: relative;
   z-index: 10;
 
-  background-image: linear-gradient(
-    90deg,
-    hsla(0 0% 100% / 1) 0%,
-    hsla(0 0% 100% / var(--active, 0)) 120%
-  );
+  background-image: linear-gradient(90deg,
+      hsla(0 0% 100% / 1) 0%,
+      hsla(0 0% 100% / var(--active, 0)) 120%);
   background-clip: text;
 
   font-size: 1rem;
@@ -233,14 +255,14 @@ h1.titulo-animado {
 .button-container {
   display: flex;
   justify-content: center;
-  margin-top: 20px; 
+  margin-top: 20px;
 }
 
 a.button {
-  display: inline-block; 
-  text-decoration: none; 
-  color: inherit; 
-  width: auto; 
+  display: inline-block;
+  text-decoration: none;
+  color: inherit;
+  width: auto;
   max-width: fit-content;
 }
 
@@ -249,7 +271,7 @@ a.button {
 
 /* NAVBAR ESTILIZADO */
 nav {
-  background-color: #1a1a1a; 
+  background-color: #1a1a1a;
   padding: 15px 30px;
   font-family: 'Segoe UI', sans-serif;
   position: fixed;
@@ -272,7 +294,7 @@ nav .navbar-brand {
 }
 
 nav .navbar-brand:hover {
-  background-position: right center; 
+  background-position: right center;
 }
 
 /* Links del menú */
@@ -301,7 +323,7 @@ nav .navbar-nav li a::after {
   height: 2px;
   bottom: 0;
   left: 0;
-  background-color: #00bfff; 
+  background-color: #00bfff;
   transition: 0.3s;
 }
 
@@ -347,21 +369,25 @@ nav .navbar-nav li a:hover {
   overflow: hidden;
   transition-duration: .3s;
 }
+
 /* instagram*/
 .containerOne:hover {
   background-color: #d62976;
   transition-duration: .3s;
 }
+
 /* twitter*/
 .containerTwo:hover {
   background-color: #00acee;
   transition-duration: .3s;
 }
+
 /* linkdin*/
 .containerThree:hover {
   background-color: #0072b1;
   transition-duration: .3s;
 }
+
 /* Whatsapp*/
 .containerFour:hover {
   background-color: #128C7E;
@@ -408,17 +434,17 @@ footer {
   width: 100%;
   display: flex;
   justify-content: center;
-  background-color: #212529; 
+  background-color: #212529;
   padding: 20px 0;
 }
 
 
 footer .card {
   display: flex;
-  flex-direction: row; 
+  flex-direction: row;
   gap: 20px;
-  background: transparent; 
-  box-shadow: none; 
+  background: transparent;
+  box-shadow: none;
   padding: 0;
 }
 
@@ -438,14 +464,14 @@ footer .card {
   padding: 40px 20px;
 
   display: flex;
-  justify-content: center; /* centra horizontalmente */
-  align-items: center;     /* centra verticalmente */
-  flex-wrap: wrap;         /* permite que las cards bajen si no entran en una fila */
-  gap: 20px;               /* espacio entre cards */
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
   text-align: center;
 }
 
-/* Quitar cualquier posicionamiento absoluto del footer */
+
 footer.footer_proyectos {
   width: 100%;
 }
@@ -464,8 +490,8 @@ footer.footer_proyectos {
 }
 
 .skill-icon svg:hover {
-  transform: scale(1.2); /* Agranda un 20% */
-  filter: drop-shadow(0 0 10px rgba(0,0,0,0.3)); /* Sombra ligera */
+  transform: scale(1.2);
+  filter: drop-shadow(0 0 10px rgba(0, 0, 0, 0.3));
 }
 
 .skill-icon p {
@@ -491,13 +517,13 @@ footer.footer_proyectos {
   box-shadow: 0 0 8px rgba(13, 110, 253, 0.3);
 }
 
-.form-floating > label {
+.form-floating>label {
   color: #6c757d;
   transition: all 0.3s ease;
 }
 
-.form-floating > .form-control:focus ~ label,
-.form-floating > .form-control:not(:placeholder-shown) ~ label {
+.form-floating>.form-control:focus~label,
+.form-floating>.form-control:not(:placeholder-shown)~label {
   color: #0d6efd;
   font-weight: 500;
 }
@@ -523,7 +549,7 @@ footer.footer_proyectos {
 /* Contenedor del botón centrado */
 .button-container {
   display: flex;
-  justify-content: center; /* centra horizontalmente */
+  justify-content: center;
   margin-top: 20px;
 }
 
@@ -534,7 +560,7 @@ footer.footer_proyectos {
   background: royalblue;
   color: white;
   padding: 0.7em 1.2em;
-  display: flex;       /* mantiene el flex para icono + texto */
+  display: flex;
   align-items: center;
   border: none;
   border-radius: 16px;
@@ -572,7 +598,56 @@ footer.footer_proyectos {
 }
 
 @keyframes fly-1 {
-  from { transform: translateY(0.1em); }
-  to { transform: translateY(-0.1em); }
+  from {
+    transform: translateY(0.1em);
+  }
+
+  to {
+    transform: translateY(-0.1em);
+  }
 }
 
+
+
+
+
+
+
+
+
+
+
+
+/* mediaQ */
+
+
+/* index */
+
+/* Media query para dispositivos móviles */
+@media (max-width: 768px) {
+  .titulo-animado {
+    font-size: 40px;
+    line-height: 1.2;
+    max-width: 100%;
+    overflow: hidden;
+  }
+
+  .titulo-animado span.text-primary {
+    font-size: 40px;
+  }
+}
+
+
+
+/* MEDIA QUERY PARA SOBRE MI EN MOBILE */
+@media (max-width: 768px) {
+
+  /* Footer siempre al final */
+  footer {
+    position: relative;
+    /* quitar fixed/absolute si lo tenía */
+    bottom: auto;
+    transform: none;
+    width: 100%;
+  }
+}
